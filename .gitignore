@@ -1,4 +1,11 @@
+# IntelliJ
 .idea/
-.cpcache/
-target/
 *.iml
+
+# Leiningen / Clojure
+.lein-repl-history
+.nrepl-port
+target/
+
+# Temporary files
+*.log
